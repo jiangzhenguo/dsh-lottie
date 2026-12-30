@@ -3,7 +3,7 @@
 一个运行在 DeepSeek Harness（DSH）右侧栏中的 Lottie 动画播放器。插件使用 `lottie-web` 的 SVG 渲染器，提供内置示例、本地文件加载、远程 URL 加载和常用播放控制，适合快速检查动画内容、循环效果与播放速度。
 
 - 包名：`@jiangzhenguo/dsh-lottie-player`
-- 当前版本：`1.3.0`
+- 当前版本：`1.4.0`
 - GitHub：[`jiangzhenguo/dsh-lottie`](https://github.com/jiangzhenguo/dsh-lottie)
 - npm：[`@jiangzhenguo/dsh-lottie-player`](https://www.npmjs.com/package/@jiangzhenguo/dsh-lottie-player)
 - 许可证：MIT
@@ -26,6 +26,7 @@
 - 使用 DSH 主题变量，随宿主界面切换亮色和暗色外观。
 - 遵循系统的“减少动态效果”偏好。
 - 显示加载、格式错误、网络错误、超时和渲染错误等状态。
+- 兼容 DSH `0.2.2-rc.5` 至 `0.4.x`，并已在 DSH `0.4.0-rc.2` 的 React 19 客户端运行时中验证加载。
 
 ## 安装
 
@@ -40,7 +41,7 @@ https://raw.githubusercontent.com/jiangzhenguo/dsh-lottie/main/market/index.json
 1. 在 DSH **插件** 页面的实验性插件下启用 **自定义插件索引**。
 2. 打开 **发现**，选择 **添加索引源**。
 3. 粘贴上面的 HTTPS 地址并保存。
-4. 搜索 **Lottie 播放器**，核对安装来源为 npm 包 `@jiangzhenguo/dsh-lottie-player@1.3.0`，然后安装。
+4. 搜索 **Lottie 播放器**，核对安装来源为 npm 包 `@jiangzhenguo/dsh-lottie-player@1.4.0`，然后安装。
 
 索引源由 DSH 按 Profile 保存。索引内容缓存约 10 分钟，版本更新后稍候再刷新即可。
 
@@ -243,7 +244,7 @@ npm 包包含已经构建好的 `client.js`，普通安装后不需要再次执�
 
 ### 环境
 
-- 当前安装依据：DSH `0.2.2-rc.5` 的右侧栏扩展 API。
+- 当前安装依据：DSH `0.4.0-rc.2` 的右侧栏扩展 API 与 React 19 客户端运行时；插件声明的 `engines.dsh` 同时覆盖 `0.2.2-rc.5`、`0.3.x` 和 `0.4.x`。
 - 构建工具：Node.js 与 npm。
 - 运行时 React 由 DSH 浏览器模块表提供，不需要在插件中重复安装或打包 React。
 
